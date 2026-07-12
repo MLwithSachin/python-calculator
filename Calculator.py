@@ -1,8 +1,8 @@
 print("Simple Calculator")
 
-a = float(input("Enter first number: "))
-op = input("Operator (+,-,*,/): ")
-b = float(input("Enter second number: "))
+a = 10
+op = "+"
+b = 5
 
 if op == "+":
     print(a + b)
